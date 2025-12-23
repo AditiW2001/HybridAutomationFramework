@@ -1,0 +1,57 @@
+2025-12-22 20:49:37.597 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\BADWA03\eclipse-workspace\HybridAutomationFramework\grouping.xml"
+2025-12-22 20:49:37.822 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\BADWA03\eclipse-workspace\HybridAutomationFramework\grouping.xml
+
+2025-12-22 20:49:51.647 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Starting TC001_AccountRegistrationTest***********
+2025-12-22 20:49:51.785 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Clicked on my account***********
+2025-12-22 20:49:52.317 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Clicked on Register***********
+2025-12-22 20:49:52.323 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Providing Customer Details***********
+2025-12-22 20:49:54.395 [main] DEBUG testCases.TC001_AccountRegistrationTest - Debug logs
+2025-12-22 20:49:54.395 [main] INFO  testCases.TC001_AccountRegistrationTest - *****************Exexution Completed*********
+2025-12-22 20:49:58.885 [main] INFO  testCases.TC002_LoginTest - ********Starting Login Test**********
+2025-12-22 20:49:59.411 [main] INFO  testCases.TC002_LoginTest - ********Open Login Page**********
+2025-12-22 20:49:59.660 [main] INFO  testCases.TC002_LoginTest - ********Logged In**********
+2025-12-22 20:49:59.665 [main] INFO  testCases.TC002_LoginTest - **************Verifying Title and Heading***********
+2025-12-22 20:50:00.464 [main] INFO  testCases.TC002_LoginTest - Page Title after login: My Account
+2025-12-22 20:50:00.513 [main] INFO  testCases.TC002_LoginTest - ****Login Test Completed***********
+2025-12-22 21:48:32.172 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\BADWA03\eclipse-workspace\HybridAutomationFramework\grouping.xml"
+2025-12-22 21:48:32.367 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\BADWA03\eclipse-workspace\HybridAutomationFramework\grouping.xml
+
+2025-12-22 21:48:39.677 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Starting TC001_AccountRegistrationTest***********
+2025-12-22 21:48:39.812 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Clicked on my account***********
+2025-12-22 21:48:40.759 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Clicked on Register***********
+2025-12-22 21:48:40.761 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Providing Customer Details***********
+2025-12-22 21:48:41.406 [main] DEBUG testCases.TC001_AccountRegistrationTest - Debug logs
+2025-12-22 21:48:41.407 [main] INFO  testCases.TC001_AccountRegistrationTest - *****************Exexution Completed*********
+2025-12-22 21:48:48.202 [main] INFO  testCases.TC002_LoginTest - ********Starting Login Test**********
+2025-12-22 21:48:48.806 [main] INFO  testCases.TC002_LoginTest - ********Open Login Page**********
+2025-12-22 21:48:49.075 [main] INFO  testCases.TC002_LoginTest - ********Logged In**********
+2025-12-22 21:48:49.094 [main] INFO  testCases.TC002_LoginTest - **************Verifying Title and Heading***********
+2025-12-22 21:48:50.179 [main] INFO  testCases.TC002_LoginTest - Page Title after login: My Account
+2025-12-22 21:48:50.224 [main] INFO  testCases.TC002_LoginTest - ****Login Test Completed***********
+2025-12-22 21:51:20.593 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\BADWA03\eclipse-workspace\HybridAutomationFramework\grouping.xml"
+2025-12-22 21:51:20.784 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\BADWA03\eclipse-workspace\HybridAutomationFramework\grouping.xml
+
+2025-12-22 21:51:26.999 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Starting TC001_AccountRegistrationTest***********
+2025-12-22 21:51:27.122 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Clicked on my account***********
+2025-12-22 21:51:28.705 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Clicked on Register***********
+2025-12-22 21:51:28.708 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Providing Customer Details***********
+2025-12-22 21:51:30.600 [main] DEBUG testCases.TC001_AccountRegistrationTest - Debug logs
+2025-12-22 21:51:30.601 [main] INFO  testCases.TC001_AccountRegistrationTest - *****************Exexution Completed*********
+2025-12-22 21:51:35.275 [main] INFO  testCases.TC002_LoginTest - ********Starting Login Test**********
+2025-12-22 21:51:35.637 [main] INFO  testCases.TC002_LoginTest - ********Open Login Page**********
+2025-12-22 21:51:35.897 [main] INFO  testCases.TC002_LoginTest - ********Logged In**********
+2025-12-22 21:51:35.900 [main] INFO  testCases.TC002_LoginTest - **************Verifying Title and Heading***********
+2025-12-22 21:51:37.468 [main] INFO  testCases.TC002_LoginTest - Page Title after login: Account Login
+2025-12-22 21:54:04.444 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\BADWA03\eclipse-workspace\HybridAutomationFramework\test-output\testng-failed.xml"
+2025-12-22 21:54:04.612 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\BADWA03\eclipse-workspace\HybridAutomationFramework\test-output\testng-failed.xml
+
+2025-12-22 21:54:10.671 [main] INFO  testCases.TC002_LoginTest - ********Starting Login Test**********
+2025-12-22 21:54:11.948 [main] INFO  testCases.TC002_LoginTest - ********Open Login Page**********
+2025-12-22 21:54:12.208 [main] INFO  testCases.TC002_LoginTest - ********Logged In**********
+2025-12-22 21:54:12.209 [main] INFO  testCases.TC002_LoginTest - **************Verifying Title and Heading***********
+2025-12-22 21:54:13.241 [main] INFO  testCases.TC002_LoginTest - Page Title after login: My Account
+2025-12-22 21:54:13.289 [main] INFO  testCases.TC002_LoginTest - ****Login Test Completed***********

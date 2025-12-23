@@ -1,0 +1,10 @@
+2025-10-25 21:13:35.377 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\BADWA03\eclipse-workspace\HybridAutomationFramework\master.xml"
+2025-10-25 21:13:35.550 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\BADWA03\eclipse-workspace\HybridAutomationFramework\master.xml
+
+2025-10-25 21:13:43.301 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Starting TC001_AccountRegistrationTest***********
+2025-10-25 21:13:43.423 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Clicked on my account***********
+2025-10-25 21:13:44.017 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Clicked on Register***********
+2025-10-25 21:13:44.021 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Providing Customer Details***********
+2025-10-25 21:13:45.497 [main] DEBUG testCases.TC001_AccountRegistrationTest - Debug logs
+2025-10-25 21:13:45.497 [main] INFO  testCases.TC001_AccountRegistrationTest - *****************Exexution Completed*********

@@ -1,0 +1,44 @@
+2025-12-15 21:02:55.971 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\BADWA03\eclipse-workspace\HybridAutomationFramework\grouping.xml"
+2025-12-15 21:02:56.193 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\BADWA03\eclipse-workspace\HybridAutomationFramework\grouping.xml
+
+2025-12-15 21:03:25.462 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\BADWA03\eclipse-workspace\HybridAutomationFramework\grouping.xml"
+2025-12-15 21:03:25.645 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\BADWA03\eclipse-workspace\HybridAutomationFramework\grouping.xml
+
+2025-12-15 21:03:47.057 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\BADWA03\eclipse-workspace\HybridAutomationFramework\grouping.xml"
+2025-12-15 21:03:47.305 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\BADWA03\eclipse-workspace\HybridAutomationFramework\grouping.xml
+
+2025-12-15 21:04:00.393 [main] INFO  testCases.TC002_LoginTest - ********Starting Login Test**********
+2025-12-15 21:04:00.906 [main] INFO  testCases.TC002_LoginTest - ********Open Login Page**********
+2025-12-15 21:04:01.918 [main] INFO  testCases.TC002_LoginTest - ********Logged In**********
+2025-12-15 21:04:01.919 [main] INFO  testCases.TC002_LoginTest - **************Verifying Title and Heading***********
+2025-12-15 21:04:01.931 [main] INFO  testCases.TC002_LoginTest - Page Title after login: My Account
+2025-12-15 21:04:01.981 [main] INFO  testCases.TC002_LoginTest - ****Login Test Completed***********
+2025-12-15 21:04:42.629 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\BADWA03\eclipse-workspace\HybridAutomationFramework\grouping.xml"
+2025-12-15 21:04:42.837 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\BADWA03\eclipse-workspace\HybridAutomationFramework\grouping.xml
+
+2025-12-15 21:04:47.802 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Starting TC001_AccountRegistrationTest***********
+2025-12-15 21:04:47.939 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Clicked on my account***********
+2025-12-15 21:04:48.380 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Clicked on Register***********
+2025-12-15 21:04:48.383 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Providing Customer Details***********
+2025-12-15 21:04:50.464 [main] DEBUG testCases.TC001_AccountRegistrationTest - Debug logs
+2025-12-15 21:04:50.465 [main] INFO  testCases.TC001_AccountRegistrationTest - *****************Exexution Completed*********
+2025-12-15 21:05:21.804 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\BADWA03\eclipse-workspace\HybridAutomationFramework\grouping.xml"
+2025-12-15 21:05:22.015 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\BADWA03\eclipse-workspace\HybridAutomationFramework\grouping.xml
+
+2025-12-15 21:05:26.893 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Starting TC001_AccountRegistrationTest***********
+2025-12-15 21:05:27.048 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Clicked on my account***********
+2025-12-15 21:05:27.548 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Clicked on Register***********
+2025-12-15 21:05:27.552 [main] INFO  testCases.TC001_AccountRegistrationTest - *********Providing Customer Details***********
+2025-12-15 21:05:29.066 [main] DEBUG testCases.TC001_AccountRegistrationTest - Debug logs
+2025-12-15 21:05:29.066 [main] INFO  testCases.TC001_AccountRegistrationTest - *****************Exexution Completed*********
+2025-12-15 21:05:33.563 [main] INFO  testCases.TC002_LoginTest - ********Starting Login Test**********
+2025-12-15 21:05:33.968 [main] INFO  testCases.TC002_LoginTest - ********Open Login Page**********
+2025-12-15 21:05:35.053 [main] INFO  testCases.TC002_LoginTest - ********Logged In**********
+2025-12-15 21:05:35.054 [main] INFO  testCases.TC002_LoginTest - **************Verifying Title and Heading***********
+2025-12-15 21:05:35.069 [main] INFO  testCases.TC002_LoginTest - Page Title after login: My Account
+2025-12-15 21:05:35.109 [main] INFO  testCases.TC002_LoginTest - ****Login Test Completed***********
